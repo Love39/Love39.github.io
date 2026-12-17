@@ -150,6 +150,13 @@ body {
   font-weight: bold;
 }
 
+/* Home Section */
+.card-icon {
+  font-size: 40px;
+  color: #7600bc;
+  margin-bottom: 15px;
+}
+
 /* About Me section */
 
 section {

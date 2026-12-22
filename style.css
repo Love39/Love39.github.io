@@ -307,3 +307,128 @@ h2 {
   font-size: 18px;
   margin-top: 20px;
 }
+
+.skill-card {
+  height: 100%;
+  padding: 25px;
+  margin-bottom: 25px;
+  background: #fff;
+  color: #333;
+  border: none;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.skill-card h3 {
+  color: #7600bc;
+  margin-bottom: 15px;
+}
+
+.skill-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.card-icon {
+  font-size: 42px;
+  color: #7600bc;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.skill-card .btn {
+  display: inline-block;
+  margin-top: auto;
+  background-color: #7600bc;
+  border-color: #7600bc;
+  padding: 10px 18px;
+}
+
+.skill-card .btn:hover {
+  background-color: #58008c;
+  border-color: #58008c;  
+}
+
+@media screen and (max-widtg: 768px) {
+  .portfolio-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sidebar {
+    position: relative;
+    order: 0;
+    width: 100%;
+    min-width: 100%;
+    height: auto;
+    padding: 20px 10px;
+  }
+
+  .profile {
+    padding: 10px 0;
+  }
+
+  .profile h2 {
+    font-size: 22px;
+  }
+
+  .nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin: 10px 0;
+    padding: 0;
+  }
+
+  .sidebar .nav-link {
+    font-size: 14px;
+    padding: 8px;
+    margin: 0;
+  }
+
+  .mainbar {
+    order: 1;
+    width: 100%;
+    margin-left: 0;
+    padding: 15px;
+}
+
+  section {
+    min-height: auto;
+    padding: 15px 5px;
+  }
+
+  #about h1 {
+    font-size:36px;
+  }
+
+  #about p {
+    font-size: 17px;
+  }
+
+  .profile-img {
+    width: 100%;
+    margin: 15px auto;
+  }
+
+  .profile-image {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .skill-card {
+    margin-bottom: 20px;
+  }
+
+  .skill-card .btn {
+    width: 100%;
+  }
+
+  .project-image {
+    max-width: 100%;
+    height: auto;
+  }
+  }

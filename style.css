@@ -442,15 +442,28 @@ h2 {
 
 .certifications {
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin: 40px auto;
+}
+
+.certifications h2 {
+  text-align: center;
+  width: 100%;
+  margin-bottom: 20px;
 }
 
 .certificate-card {
-  background: #ffffff;
+  width: 100%;
+  background-color: #ffffff;
   color: #333333;
   padding: 25px;
   margin: 20px auto;
   max-width: 550px;
   border-radius: 10px;
+  text-align: center;
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
 
@@ -462,4 +475,28 @@ h2 {
 .certificate-card p {
   color: #333333;
   margin-bottom: 20px;
+}
+
+/* footer social icons */
+.footer-socials {
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin: 25px auto;
+}
+
+.footer-socials a {
+  color: #ffffff;
+  font-size: 28px;
+  display: inline-flex;
+  text-decoration: none;
+}
+
+.footer-socials a:hover {
+  color: #00ffcc;
+}
+
+/* Sidebar social icons */
+.sidebar .socials a:hover {
+  color: #00ffcc;
 }
